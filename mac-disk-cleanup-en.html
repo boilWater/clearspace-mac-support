@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>A DaisyDisk alternative for Mac | How to review large files with Clearspace</title>
+<meta name="description" content="Looking for a DaisyDisk alternative? Follow a four-file Mac cleanup example using macOS Storage and Clearspace to decide which files to keep and how to check free space.">
+<link rel="canonical" href="https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup-en.html">
+<link rel="alternate" hreflang="zh-Hans" href="https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup.html">
+<link rel="alternate" hreflang="en" href="https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup-en.html">
+<link rel="alternate" hreflang="x-default" href="https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup.html">
+<meta property="og:site_name" content="Clearspace">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="en_US">
+<meta property="og:title" content="A DaisyDisk alternative for Mac | How to review large files with Clearspace">
+<meta property="og:description" content="Looking for a DaisyDisk alternative? Follow a four-file Mac cleanup example using macOS Storage and Clearspace to decide which files to keep and how to check free space.">
+<meta property="og:url" content="https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup-en.html">
+<meta property="og:image" content="https://boilwater.github.io/clearspace-mac-support/clearspace.png">
+<meta property="og:image:width" content="512">
+<meta property="og:image:height" content="512">
+<meta property="og:image:alt" content="Clearspace app icon">
+<meta name="twitter:card" content="summary">
+<meta name="theme-color" content="#101716">
+<link rel="icon" type="image/png" href="clearspace.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a href="en.html"><img src="clearspace.png" width="38" height="38" alt="">Clearspace</a>
+<nav aria-label="Navigation"><a href="en.html">Support</a><a href="mac-disk-cleanup-en.html" aria-current="page">Guide</a><a href="privacy-en.html">Privacy</a><a href="mac-disk-cleanup.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a></nav>
+</header>
+<main>
+<article>
+<p class="eyebrow">Clearspace developer guide · <time datetime="2026-12-12">December 12, 2026</time></p>
+<h1>Which files can you remove when your Mac is full?</h1>
+<p class="intro">A video, an installer and two archives are taking up space. The video is by far the largest file. It might also be the only copy. Here’s how to check all four files and decide what to keep.</p>
+<aside><p class="note">We develop Clearspace and have no affiliation with DaisyDisk. This guide uses the two Mac App Store listings and our own sample folder. The steps work in Clearspace 0.3.9 without a subscription. Version 0.4.0 and its VIP features were unreleased at the time of writing.</p></aside>
+<section>
+<h2>Looking for a DaisyDisk alternative?</h2>
+<p>For a breakdown by category, start with macOS. Go to System Settings → General → Storage. Note the available space, then open the details for Documents. System Data groups many types of files together. Don’t assume the entire category is disposable cache. See <a href="https://support.apple.com/en-us/102624">Apple’s Mac storage guide</a> for more options.</p>
+<p>To explore local drives and supported cloud services on an interactive map, consider <a href="https://apps.apple.com/us/app/daisydisk/id411643860?mt=12">DaisyDisk</a>, a paid download on the US store. To inspect local folders you authorize and check for duplicate files, try <a href="https://apps.apple.com/us/app/clearspace-%E7%A3%81%E7%9B%98%E6%95%B4%E7%90%86/id6834536778?mt=12">Clearspace</a>. At the time of review, version 0.3.9 was a free download for macOS 14 or later. Check your local store for pricing and availability.</p>
+</section>
+<section>
+<h2>1. Start with one folder</h2>
+<p>Choose Downloads in Clearspace and grant access in the macOS folder picker. Once the scan finishes, open Space explorer. Compare the bars next to the folder sizes and follow the largest folder down to the files inside it. The total covers the scanned location, so it may only explain part of your disk usage.</p>
+<figure>
+<a href="storage-map.jpg"><img src="storage-map.jpg" alt="Full-size storage map in Chinese showing a 127.9 MB video, a 4.2 MB installer and two 2.1 MB archives" loading="lazy" width="1440" height="900"></a>
+<figcaption>The demo folder contains 136.3 MB. One video accounts for about 94%.</figcaption>
+</figure>
+</section>
+<section>
+<h2>2. Choose which copies to keep</h2>
+<p>Open the scan results. Locate each candidate in Finder to check its path and purpose.</p>
+<ul>
+<li><strong>Video · 127.9 MB.</strong> Play it first. Keep the original if an editing project still links to it or you lack a working backup.</li>
+<li><strong>Installer · 4.2 MB.</strong> Check that the installed app opens. Keep the installer if you may need this exact version again and can’t download it elsewhere.</li>
+<li><strong>Archives · 2.1 MB each.</strong> Matching names and sizes alone can be misleading. Check that the two archives appear in the same duplicate group, then compare their paths. Keep the one your project uses. If the second is a backup, keep that too.</li>
+</ul>
+<figure>
+<a href="scan-results.jpg"><img src="scan-results.jpg" alt="Full-size scan results in Chinese showing three candidates totaling 134.2 MB with zero items selected" loading="lazy" width="1440" height="900"></a>
+<figcaption>Clearspace found three candidates totaling 134.2 MB. Nothing is selected yet.</figcaption>
+</figure>
+<p>Suppose the installer and one archive are expendable, while the video is your only copy. Select just those two items. You’ll review about <strong>6.3 MB</strong> out of the 134.2 MB suggested by the scan.</p>
+</section>
+<section>
+<h2>3. Check your work before emptying Trash</h2>
+<p>Review the selection and confirm the move to Trash. Reopen the project and the archive you kept. If something is missing, try Restore in Activity while the file is still in Trash and the original folder is accessible.</p>
+<p>Files in Trash still take up space. Check <strong>everything in Trash</strong> and verify your backups before emptying it. Once you empty Trash, Clearspace can no longer put those files back. Return to Storage and wait for macOS to update the available space. The change may differ from the selected file sizes.</p>
+</section>
+<section>
+<h2>Try it with a folder you know</h2>
+<p>Choose Downloads or a finished project. Find the biggest file first, then decide whether to keep it.</p>
+<div class="actions"><a class="button" href="https://apps.apple.com/us/app/clearspace-%E7%A3%81%E7%9B%98%E6%95%B4%E7%90%86/id6834536778?mt=12">View on the Mac App Store</a></div>
+<p class="note">US store · <a href="https://apps.apple.com/cn/app/id6834536778?mt=12&amp;l=en">China mainland store</a> · App ID 6834536778</p>
+</section>
+</article>
+</main>
+<footer><a href="en.html">Clearspace Support</a><a href="en.html#contact">Contact support</a><a href="privacy-en.html">Privacy Policy</a></footer>
+</body>
+</html>
