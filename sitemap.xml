@@ -1,9 +1,64 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/</loc></url>
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup.html</loc></url>
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/privacy.html</loc></url>
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/en.html</loc></url>
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup-en.html</loc></url>
-  <url><loc>https://boilwater.github.io/clearspace-mac-support/privacy-en.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/en.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/downloads-folder.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/duplicate-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/find-large-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/folder-size.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/index.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/mac-update-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/memory-vs-storage.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/old-installers.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/screen-recordings.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/system-data.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/en/trash-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/downloads-folder.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/duplicate-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/find-large-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/folder-size.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/index.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/mac-update-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/memory-vs-storage.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/old-installers.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/screen-recordings.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/system-data.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ja/trash-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/downloads-folder.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/duplicate-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/find-large-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/folder-size.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/index.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/mac-update-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/memory-vs-storage.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/old-installers.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/screen-recordings.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/system-data.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/ko/trash-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/downloads-folder.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/duplicate-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/find-large-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/folder-size.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/index.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/mac-update-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/memory-vs-storage.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/old-installers.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/screen-recordings.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/system-data.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hans/trash-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/downloads-folder.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/duplicate-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/find-large-files.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/folder-size.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/index.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/mac-update-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/memory-vs-storage.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/old-installers.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/screen-recordings.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/system-data.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/guides/zh-Hant/trash-space.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup-en.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/mac-disk-cleanup.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/privacy-en.html</loc></url>
+<url><loc>https://boilwater.github.io/clearspace-mac-support/privacy.html</loc></url>
 </urlset>
