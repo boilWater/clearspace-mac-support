@@ -1,0 +1,8 @@
+<!doctype html>
+<html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mac 解压后能删 ZIP 吗？先查压缩包里有没有漏掉的文件 | Clearspace</title><link rel="canonical" href="https://boilwater.github.io/clearspace-mac-support/article-mac-check-zip-before-delete.html">
+<meta name="description" content="假设「下载」里有一个 2 GB 的「项目交付.zip」，旁边还有一个 3 GB 的同名文件夹。文件夹更大，能证明原来的东西都在吗？不能。你后来导出的一段视频，就可能掩盖缺少的几张原图。"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="guides/guides.css"></head>
+<body><main><article><a href="guides/zh-Hans/index.html">返回 Mac 磁盘整理指南</a>
+<p>Clearspace · bai liang · <time>2026-12-14</time></p><h1>Mac 解压后能删 ZIP 吗？先查压缩包里有没有漏掉的文件</h1><p>假设「下载」里有一个 2 GB 的「项目交付.zip」，旁边还有一个 3 GB 的同名文件夹。文件夹更大，能证明原来的东西都在吗？不能。你后来导出的一段视频，就可能掩盖缺少的几张原图。</p>
+<h2>先找一个最容易漏掉的文件</h2><p>在访达按 Option-Command-L 打开「下载」，按 Command-2 切到列表视图。先挑一个你认识的 ZIP。假设交付清单里有「成片」「原图」和「授权书.pdf」，解压目录里却只有前两项。哪怕成片能播放，也先保留压缩包。</p><h2>空间不够再解压一次，可以只列出文件名</h2><p>如果你熟悉终端，输入下面的命令，在最后留一个空格，然后从访达把 ZIP 拖到终端窗口，按回车。系统会填入路径。</p><pre>/usr/bin/unzip -Z1 </pre><p>这一步只列出包里的路径，不会解压或删除文件。找找清单里的授权书，再回访达核对实际位置。遇到乱码、报错或不认识的压缩包，先停下。文件名一致也不能证明内容一致。</p><h2>哪些情况该留下原包？</h2><p>如果这是唯一的交付原件、需要保留签名或以后要按原样转交，请保留 ZIP 或先做经过验证的备份。若确认重要文件都能打开、版本正确、原包也可以重新取得，再考虑把 ZIP 移到废纸篓。清空前检查其他项目。</p><h2>压缩包太多，先看哪一个？</h2><p>我是 Clearspace 的开发者。可以用 Clearspace 扫描你授权的下载目录，从空间地图里找出占用较大的文件，再到访达逐个核对。上面列出 ZIP 内容的步骤用的是 macOS 终端，空间地图本身不能判断交付物是否齐全。</p>
+<p><a href="https://apps.apple.com/cn/app/id6834536778?mt=12&amp;pt=118401820&amp;ct=cs_zip_261214">在 Mac App Store 查看 Clearspace</a></p></article></main></body></html>
