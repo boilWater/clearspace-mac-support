@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 710" preserveAspectRatio="none">
+<defs>
+<linearGradient id="back" x1="0" y1=".5" x2="1" y2=".3">
+<stop stop-color="#cefff2" stop-opacity="0"/><stop offset=".45" stop-color="#7ce7c1"/><stop offset="1" stop-color="#20b7ac"/>
+</linearGradient>
+<linearGradient id="flow" x1=".5" y1="0" x2=".85" y2="1">
+<stop stop-color="#bbffdf"/><stop offset=".44" stop-color="#57e7c6"/><stop offset=".85" stop-color="#079999"/><stop offset="1" stop-color="#05797e"/>
+</linearGradient>
+<linearGradient id="front" x1="0" y1=".6" x2="1" y2=".4">
+<stop stop-color="#cdfff3"/><stop offset=".3" stop-color="#80f6ce"/><stop offset=".73" stop-color="#00a686"/><stop offset="1" stop-color="#094458"/>
+</linearGradient>
+<linearGradient id="light"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".55" stop-color="#eafffa" stop-opacity=".95"/><stop offset="1" stop-color="#fff" stop-opacity=".36"/></linearGradient>
+</defs>
+<path d="M40 710C990 653 926 140 1500 -48V740H0Z" fill="url(#back)"/>
+<path d="M-70 647C500 870 1030 104 1580 30V770H-70Z" fill="url(#flow)"/>
+<path d="M-70 647C500 870 1030 104 1580 30" fill="none" stroke="white" stroke-width="2" opacity=".7"/>
+<path d="M-60 567C420 860 970 414 1540 170V740H-60Z" fill="url(#front)"/>
+<g stroke="url(#light)" fill="none" stroke-width="1.2">
+<path d="M-60 566C420 860 970 414 1540 170"/>
+<path d="M-60 573C420 856 970 428 1540 181"/>
+<path d="M-60 580C420 852 970 442 1540 192"/>
+<path d="M-60 587C420 848 970 456 1540 203"/>
+<path d="M-60 594C420 844 970 470 1540 214"/>
+<path d="M-60 601C420 840 970 484 1540 225"/>
+<path d="M-60 608C420 836 970 498 1540 236"/>
+<path d="M-60 615C420 832 970 512 1540 247"/>
+<path d="M-60 622C420 828 970 526 1540 258"/>
+<path d="M-60 629C420 824 970 540 1540 269"/>
+<path d="M-60 636C420 820 970 554 1540 280"/>
+<path d="M-60 643C420 816 970 568 1540 291"/>
+<path d="M-60 650C420 812 970 582 1540 302"/>
+<path d="M-60 657C420 808 970 596 1540 313"/>
+<path d="M-60 664C420 804 970 610 1540 324"/>
+<path d="M-60 671C420 800 970 624 1540 335"/>
+<path d="M-60 678C420 796 970 638 1540 346"/>
+<path d="M-60 685C420 792 970 652 1540 357"/>
+<path d="M-60 692C420 788 970 666 1540 368"/>
+<path d="M-60 699C420 784 970 680 1540 379"/>
+<path d="M-60 706C420 780 970 694 1540 390"/>
+<path d="M-60 713C420 776 970 708 1540 401"/>
+<path d="M-60 720C420 772 970 722 1540 412"/>
+<path d="M-60 727C420 768 970 736 1540 423"/>
+<path d="M-60 734C420 764 970 750 1540 434"/>
+<path d="M-60 741C420 760 970 764 1540 445"/>
+<path d="M-60 748C420 756 970 778 1540 456"/>
+<path d="M-60 755C420 752 970 792 1540 467"/>
+<path d="M-60 762C420 748 970 806 1540 478"/>
+<path d="M-60 769C420 744 970 820 1540 489"/>
+<path d="M-60 776C420 740 970 834 1540 500"/>
+<path d="M-60 783C420 736 970 848 1540 511"/>
+<path d="M-60 790C420 732 970 862 1540 522"/>
+<path d="M-60 797C420 728 970 876 1540 533"/>
+<path d="M-60 804C420 724 970 890 1540 544"/>
+<path d="M-60 811C420 720 970 904 1540 555"/>
+</g>
+<path d="M0 731C460 450 1040 906 1560 427V780H0Z" fill="url(#front)" opacity=".55"/>
+</svg>
